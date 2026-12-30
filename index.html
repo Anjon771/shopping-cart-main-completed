@@ -1,16 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      type="image/png"
-      rel="icon"
-      href="https://img.icons8.com/laces/512/null/shoes.png" />
-    <title>Shopping Cart</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Square Short | It is a shoe</title>
+<meta name="description" content="A sneaker shop page where a sliding puzzle turns into a shoe as you scroll.">
+<link rel="icon" href="img/orange.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">One Square Short</a>
+  <nav aria-label="Main"><a href="#make">Puzzle</a><a href="#menu">Shoes</a><a href="#about">Rules</a><a href="#find">Help</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>It is</i></span> <span><i>a shoe</i></span></h1>
+  <div class="prod"><img src="img/orange.webp" alt="Two white and orange high sneakers on an orange background" width="1000" height="1000"></div>
+  <div class="say"><p>Sixteen sneakers in very loud rooms. You do not have to solve anything to buy one.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><rect x="6" y="6" width="588" height="588" rx="44" fill="#23104a"/><rect x="27" y="27" width="546" height="546" rx="26" fill="#3d2470"/><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="3 3 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="185 3 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="367 3 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="3 185 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="185 185 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="367 185 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="3 367 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="185 367 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><g class="ti"><svg x="3" y="3" width="176" height="176" viewBox="367 367 176 176"><image href="img/candy.webp" width="546" height="546"/></svg><rect x="3" y="3" width="176" height="176" rx="14" fill="none" stroke="#23104a" stroke-width="7"/></g><rect id="done9" x="27" y="27" width="546" height="546" rx="26" fill="#fff"/></svg></div>
+  <div><h2>Do not help me</h2><ol id="steps">
+    <li><h3>That is a sole</h3><p>Or a sunset. Too early to say.</p></li>
+    <li><h3>No, the other way</h3><p>You put it back where it was. Everyone saw.</p></li>
+    <li><h3>Wait, wait, wait</h3><p>It is pink. It has laces. Do not tell me.</p></li>
+    <li><h3>Told you</h3><p>It is a shoe. It was always a shoe.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Sixteen finished ones</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">House rules</h2><p class="rise">Try them on, walk around, jump once. If they feel wrong after a week outside, bring them back dirty. We mean it.</p><p class="rise">No turning the box over to shake out a discount.</p></div>
+  <div class="pic2 rise"><img src="img/legs.webp" alt="Two feet in beige sneakers held up against the sky" width="1400" height="973" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/salmon.webp" alt="Pink and green sneakers on a green background" width="1000" height="1000" loading="lazy"></div>
+  <div><h2 class="rise">A piece is missing</h2><p class="rise">No laces in the box? Two left shoes? Somebody’s sandwich? Send a photo and we fix it the same day.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(26vw,416px)"><span style="--i:0">S</span><span style="--i:1">o</span><span style="--i:2">l</span><span style="--i:3">v</span><span style="--i:4">e</span><span style="--i:5">d</span></p><div class="wrap foot"><p>No taking the tiles out with a knife.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
